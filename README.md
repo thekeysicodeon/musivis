@@ -1,0 +1,7 @@
+I built musivis mainly as a way to better understand and tune my own equalizer settings. When adjusting bass, mids, and treble on an EQ, it’s often hard to tell what’s actually changing beyond just “it sounds different.” I wanted something that would let me see those changes clearly — especially how different frequency ranges respond when I tweak the sliders.
+
+The program listens to live audio through the microphone and continuously breaks it down into its frequency components. It converts the sound from a raw waveform into a frequency spectrum using Fast Fourier Transform (FFT), which shows how much energy is present in different frequency ranges at any given moment. This makes it easy to visually identify where the bass is hitting, where vocals sit, and how strong the higher frequencies are.
+
+I also added simple beat detection by tracking energy spikes in lower frequencies, since bass and kick drums are usually what dominate that range. When there’s a strong beat, the visualization reacts, which helps confirm how changes in the low-end EQ affect the overall rhythm and punch of a track.
+
+The project is built in Python using NumPy for signal processing, SoundDevice for capturing live audio, and Matplotlib for rendering the visuals. Beyond just being a visual tool, it helped me better understand how music is structured in terms of frequencies and how equalizer adjustments actually shape the sound. It turned something that was previously intuitive and trial-based into something I could analyze and refine more deliberately.
